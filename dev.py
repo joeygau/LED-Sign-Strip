@@ -1,3 +1,7 @@
+# apologies to the hackatime people or anyone reading this in hack club. this script was made with AI to automate hot code changes in interface.py
+# idk waht the rules are againt AI use in any of the ysws thingies, but yeah. simple chatgpt stuff eventually i learn what all this code does. all i know is that
+# most of the time it works, but if i do some dickery sometimes it doesnt.
+
 import subprocess
 import sys
 import time
@@ -34,4 +38,4 @@ except KeyboardInterrupt:
     if process:
         process.terminate()
 
-observer.join()
+observer.join() # TODO: learn this lol
